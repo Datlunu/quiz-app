@@ -1,0 +1,85 @@
+[
+  {
+    "id": 1,
+    "question": "What does CSS stand for?",
+    "options": [
+      "Computer Style Sheets",
+      "Cascading Style Sheets",
+      "Creative Styling System",
+      "Colorful Style Syntax"
+    ],
+    "correctAnswer": "Cascading Style Sheets"
+  },
+  {
+    "id": 2,
+    "question": "Which React hook lets you add state to a functional component?",
+    "options": ["useReducer", "useRef", "useEffect", "useState"],
+    "correctAnswer": "useState"
+  },
+  {
+    "id": 3,
+    "question": "What command starts a Vite development server?",
+    "options": ["npm start", "npm run dev", "npm run serve", "npm preview"],
+    "correctAnswer": "npm run dev"
+  },
+  {
+    "id": 4,
+    "question": "Which HTML element is used to mount a React app by default?",
+    "options": ["<section>", "<main>", "<div>", "<article>"],
+    "correctAnswer": "<div>"
+  },
+  {
+    "id": 5,
+    "question": "What does JSX compile down to?",
+    "options": ["HTML strings", "SVG markup", "Vanilla JS function calls", "Binary code"],
+    "correctAnswer": "Vanilla JS function calls"
+  },
+  {
+    "id": 6,
+    "question": "Which Tailwind utility controls element spacing between flex children?",
+    "options": ["gap-x", "space-x", "divide-x", "m-auto"],
+    "correctAnswer": "space-x"
+  },
+  {
+    "id": 7,
+    "question": "What is the default HTTP method used by fetch when not specified?",
+    "options": ["POST", "PUT", "GET", "PATCH"],
+    "correctAnswer": "GET"
+  },
+  {
+    "id": 8,
+    "question": "Which React hook is ideal for running side effects like data fetching?",
+    "options": ["useMemo", "useEffect", "useLayoutEffect", "useSyncExternalStore"],
+    "correctAnswer": "useEffect"
+  },
+  {
+    "id": 9,
+    "question": "What keyword declares a constant in modern JavaScript?",
+    "options": ["const", "static", "final", "immutable"],
+    "correctAnswer": "const"
+  },
+  {
+    "id": 10,
+    "question": "Which array method returns a new array with items that pass a test?",
+    "options": ["map", "filter", "reduce", "find"],
+    "correctAnswer": "filter"
+  },
+  {
+    "id": 11,
+    "question": "What does the Vite dev server provide out of the box?",
+    "options": [
+      "Automatic PHP templating",
+      "Bundling only in production",
+      "Lightning-fast hot module replacement",
+      "Database migrations"
+    ],
+    "correctAnswer": "Lightning-fast hot module replacement"
+  },
+  {
+    "id": 12,
+    "question": "Which CSS unit adapts based on the font size of the root element?",
+    "options": ["px", "em", "rem", "vh"],
+    "correctAnswer": "rem"
+  }
+]
+
